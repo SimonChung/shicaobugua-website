@@ -1,0 +1,25 @@
+:root{color-scheme:light;--ink:#302c25;--seal:#913929;--line:#d6c7ab;--paper:#f9f5ec}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1.05rem/1.9 -apple-system,BlinkMacSystemFont,"PingFang TC",sans-serif}
+header,footer,article,.cover{max-width:64rem;margin:auto;padding:1.45rem clamp(1.3rem,5vw,4rem)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+a{color:var(--seal);text-underline-offset:.35em;overflow-wrap:anywhere}
+a:hover{color:#502117}
+h1,h2,.logo,blockquote{font-family:"Songti TC","Noto Serif TC",serif;text-wrap:balance;line-height:1.45;letter-spacing:.06em}
+.logo{color:var(--ink);text-decoration:none;font-weight:bold;font-size:1.3rem}
+.logo span{display:inline-block;color:var(--paper);background:var(--seal);padding:.2em .33em;border-radius:3px;margin-right:.65rem}
+.hero{background:radial-gradient(ellipse at 80% 0%,#534233,#201d19 78%);color:#fff5df}
+.cover{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:2rem;padding-block:clamp(3rem,7vw,6rem)}
+small{color:#765032;letter-spacing:.13em}
+.cover small,blockquote{color:#ebc88a}
+h1{font-size:clamp(2.2rem,5vw,4rem);margin:.35em 0}
+blockquote{margin:.3em 0 1.1em;font-size:clamp(1.1rem,2vw,1.32rem)}
+.cover p{margin:0;max-width:27em}
+figure{margin:0;text-align:center}
+svg{width:100%;max-width:19rem}
+figcaption{font-size:.9rem;letter-spacing:.2em;color:#f1d8aa}
+article{max-width:53rem;padding-block:2.7rem}
+h2{font-size:1.45rem;margin:1.4rem 0 .4rem}
+article p{margin:.5rem 0 1.6rem}
+footer{font-size:.95rem;border-top:1px solid var(--line);padding-bottom:3rem}
+@media(max-width:640px){.cover{grid-template-columns:auto;gap:1rem}.cover svg{max-width:12rem}footer{display:grid}}
